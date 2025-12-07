@@ -1,0 +1,68 @@
+Sharvika Hemnish
+Email: sharvika@example.com
+Phone: +91-9876543210
+LinkedIn: linkedin.com/in/sharvika
+GitHub: github.com/sharvika
+
+----------------------------------------
+Objective
+----------------------------------------
+Highly motivated software engineer with 2 years of experience in full-stack development. Seeking to leverage skills in Python, JavaScript, and cloud technologies to contribute to innovative projects.
+
+----------------------------------------
+Education
+----------------------------------------
+Bachelor of Technology in Computer Science
+XYZ University, India
+2018 - 2022
+CGPA: 8.7/10
+
+----------------------------------------
+Skills
+----------------------------------------
+- Programming Languages: Python, Java, JavaScript
+- Web Development: HTML, CSS, React, Django
+- Databases: MySQL, MongoDB
+- Tools: Git, Docker, VS Code
+- Cloud: AWS, Azure
+
+----------------------------------------
+Experience
+----------------------------------------
+Software Developer | ABC Tech Solutions | Jul 2022 - Present
+- Developed and maintained web applications using Django and React.
+- Implemented RESTful APIs and integrated third-party services.
+- Optimized database queries, improving application performance by 20%.
+- Collaborated with cross-functional teams for agile development.
+
+Intern | DEF Innovations | Jan 2022 - Jun 2022
+- Assisted in developing a Python-based automation tool.
+- Conducted software testing and debugging for internal projects.
+
+----------------------------------------
+Projects
+----------------------------------------
+Intelligent Resume Analyzer
+- Built a web application to parse and analyze resumes for skills and experience.
+- Technologies: Python, Streamlit, NLTK, PDF parsing.
+
+E-commerce Website
+- Developed a full-stack e-commerce platform with user authentication and payment gateway.
+- Technologies: React, Node.js, MongoDB
+
+----------------------------------------
+Certifications
+----------------------------------------
+- AWS Certified Solutions Architect – Associate
+- Certified Python Programmer – XYZ Institute
+
+----------------------------------------
+Achievements
+----------------------------------------
+- Won 1st place in Hackathon XYZ 2021.
+- Published a research paper on Machine Learning in ABC Journal.
+
+----------------------------------------
+References
+----------------------------------------
+Available upon request.
